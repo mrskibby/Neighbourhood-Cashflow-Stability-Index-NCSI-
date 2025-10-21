@@ -1,0 +1,1485 @@
+With suburb:
+
+Amenities:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/amenity?suburb=Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+
+Response:
+{
+  "results": [
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "category": "Green Spaces",
+      "lat": -33.01471698452997,
+      "lon": 151.66683300380805,
+      "name": ""
+    },
+    ........
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "category": "Bus Stop",
+      "lat": -33.0206749,
+      "lon": 151.6475004,
+      "name": ""
+    }
+  ]
+}
+
+
+Demographic:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/demographics?suburb=Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+
+Response:
+{
+  "age_brackets": [
+    {
+      "age": "0-17",
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "gender": "females",
+      "proportion": 0.08
+    },
+    ......
+    {
+      "age": "Total",
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "gender": "males",
+      "proportion": 0.49
+    },
+    {
+      "age": "Total",
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "gender": "persons",
+      "proportion": 1
+    }
+  ],
+  "income": [
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "cr": {
+        "area_level": "cr",
+        "area_name": "Newcastle and Lake Macquarie",
+        "median_income": 89440,
+        "proportion": 0.15
+      },
+      "income_bracket": "<$15k",
+      "median_income": 90480,
+      "proportion": 0.152,
+      "sa3": {
+        "area_level": "sa3",
+        "area_name": "Lake Macquarie - East",
+        "median_income": 173000,
+        "proportion": 0.15
+      }
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "cr": {
+        "area_level": "cr",
+        "area_name": "Newcastle and Lake Macquarie",
+        "median_income": 89440,
+        "proportion": 0.27
+      },
+      "income_bracket": "$15k-$32k",
+      "median_income": 90480,
+      "proportion": 0.295,
+      "sa3": {
+        "area_level": "sa3",
+        "area_name": "Lake Macquarie - East",
+        "median_income": 173000,
+        "proportion": 0.27
+      }
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "cr": {
+        "area_level": "cr",
+        "area_name": "Newcastle and Lake Macquarie",
+        "median_income": 89440,
+        "proportion": 0.26
+      },
+      "income_bracket": "$33k-$64k",
+      "median_income": 90480,
+      "proportion": 0.268,
+      "sa3": {
+        "area_level": "sa3",
+        "area_name": "Lake Macquarie - East",
+        "median_income": 173000,
+        "proportion": 0.26
+      }
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "cr": {
+        "area_level": "cr",
+        "area_name": "Newcastle and Lake Macquarie",
+        "median_income": 89440,
+        "proportion": 0.26
+      },
+      "income_bracket": "$65k-$155k",
+      "median_income": 90480,
+      "proportion": 0.256,
+      "sa3": {
+        "area_level": "sa3",
+        "area_name": "Lake Macquarie - East",
+        "median_income": 173000,
+        "proportion": 0.26
+      }
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "cr": {
+        "area_level": "cr",
+        "area_name": "Newcastle and Lake Macquarie",
+        "median_income": 89440,
+        "proportion": 0.04
+      },
+      "income_bracket": "> $156k",
+      "median_income": 90480,
+      "proportion": 0.0287,
+      "sa3": {
+        "area_level": "sa3",
+        "area_name": "Lake Macquarie - East",
+        "median_income": 173000,
+        "proportion": 0.04
+      }
+    }
+  ],
+  "population": [
+    {
+      "area_name": "Belmont North",
+      "cr": {
+        "area_level": "cr",
+        "area_name": "Newcastle and Lake Macquarie",
+        "value": 4370
+      },
+      "date": "Sat, 31 Dec 2016 00:00:00 GMT",
+      "sa3": {
+        "area_level": "sa3",
+        "area_name": "Lake Macquarie - East",
+        "value": 5120
+      },
+      "value": 5950
+    },
+    {
+      "area_name": "Belmont North",
+      "cr": {
+        "area_level": "cr",
+        "area_name": "Newcastle and Lake Macquarie",
+        "value": 5180
+      },
+      "date": "Fri, 31 Dec 2021 00:00:00 GMT",
+      "sa3": {
+        "area_level": "sa3",
+        "area_name": "Lake Macquarie - East",
+        "value": 5450
+      },
+      "value": 6010
+    },
+    {
+      "area_name": "Belmont North",
+      "cr": {
+        "area_level": "cr",
+        "area_name": "Newcastle and Lake Macquarie",
+        "value": 4170
+      },
+      "date": "Sat, 31 Dec 2011 00:00:00 GMT",
+      "sa3": {
+        "area_level": "sa3",
+        "area_name": "Lake Macquarie - East",
+        "value": 5030
+      },
+      "value": 6140
+    },
+    {
+      "area_name": "Belmont North",
+      "cr": {
+        "area_level": "cr",
+        "area_name": "Newcastle and Lake Macquarie",
+        "value": 3970
+      },
+      "date": "Sun, 31 Dec 2006 00:00:00 GMT",
+      "sa3": {
+        "area_level": "sa3",
+        "area_name": "Lake Macquarie - East",
+        "value": 4700
+      },
+      "value": 5430
+    }
+  ]
+}
+
+
+Development Applications:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/development?suburb=Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+Response:
+{
+  "results": [
+    {
+      "area_level": "address",
+      "area_name": "151 Wommara Avenue",
+      "category": "New Dwelling",
+      "date": "2024-01-26",
+      "description": "One storey Two Bedroom Secondary Dwelling - Lake Macquarie City Council CDC/103/2024",
+      "suburb": "Belmont North"
+    },
+    {
+      "area_level": "address",
+      "area_name": "96 Violet Town Road",
+      "category": "Subdivision",
+      "date": "2024-01-23",
+      "description": "1 into 3 lot Torrens Title Subdivision - Lake Macquarie City Council SWC/3/2024",
+      "suburb": "Belmont North"
+    },
+    .......
+    {
+      "area_level": "address",
+      "area_name": "3 Alfred Street",
+      "category": "New Dwelling",
+      "date": "2021-01-30",
+      "description": "Secondary Dwelling and Demolition of Existing Garage and Carport - Lake Macquarie City Council CDC/59/2021",
+      "suburb": "Belmont North"
+    },
+    {
+      "area_level": "address",
+      "area_name": "4 Buttaba Avenue",
+      "category": "New Dwelling",
+      "date": "2020-12-08",
+      "description": "Dual Occupancy (Detached) & Attached Secondary Dwelling & Retaining Wall - Lake Macquarie City Council CC/1624/2020",
+      "suburb": "Belmont North"
+    },
+    {
+      "area_level": "address",
+      "area_name": "12 Buttaba Avenue",
+      "category": "Renovation",
+      "date": "2020-11-07",
+      "description": "Alterations and Additions to a dwelling & Carport & Garage / Shed - Lake Macquarie City Council CDC/792/2020",
+      "suburb": "Belmont North"
+    }
+  ]
+}
+
+Ethnicity by Pocket:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/ethnicity?suburb=Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+Response:
+{
+  "results": [
+    {
+      "area_level": "sa1",
+      "area_name": "11101120602",
+      "ethnicity": {
+        "Australians": 0.93,
+        "Northern and Western Europeans": 0.021,
+        "South Asians": 0.021
+      }
+    },
+    {
+      "area_level": "sa1",
+      "area_name": "11101120603",
+      "ethnicity": {
+        "Australians": 0.925,
+        "Northern and Western Europeans": 0.0475
+      }
+    },
+    .......
+    {
+      "area_level": "sa1",
+      "area_name": "11101120611",
+      "ethnicity": {
+        "Australians": 0.983,
+        "Northern and Western Europeans": 0.0175
+      }
+    }
+    {
+      "area_level": "sa1",
+      "area_name": "11101120636",
+      "ethnicity": {
+        "Australians": 0.964,
+        "Northern and Western Europeans": 0.0122
+      }
+    }
+  ]
+}
+
+For Sale Properties:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/properties?suburb=Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+Response:
+{
+  "results": [
+    {
+      "address": {
+        "sa1": "11101120615",
+        "sal": "Belmont North",
+        "state": "NSW",
+        "street": "25 Seacroft Close"
+      },
+      "area_level": "address",
+      "area_name": "25 Seacroft Close, Belmont North, NSW",
+      "attributes": {
+        "bathrooms": 2,
+        "bedrooms": 4,
+        "building_size": "None",
+        "description": "Positioned on an expansive block with lush bushland to the rear, this incredible property creates a private sanctuary accentuating effortless family living, complemented by multiple living spaces and fabulous resort-style entertaining.\n\nFramed by verdant views and flooded with natural light, open-plan living acts an enticing hub, showcasing richly toned timber floors and polished design. Offering distinct zones for living and dining, the space is centred by a gorgeous kitchen, where keen home cooks will appreciate gas cooking and quality appliances. With three bedrooms and a tastefully appointed bathroom set off to the side, the fourth bedroom and bathroom is positioned downstairs, alongside a handy second lounge room. Sure to be a standout for entertainers, the rear alfresco is an absolute delight, featuring a built-in pizza oven and a lush sweeping outlook. For the kids, the massive backyard is perfect for running around on, and could accommodate a pool, should you feel like adding on (STCA).\n\nSituated at the end of a cul-de-sac in a lovely, family-friendly neighbourhood, the setting is quiet yet convenient, thanks to its proximity to the Pacific Highway. The run into Newcastle takes about 20 minutes, while major shopping can be found nearby in Bennetts Green, Charlestown Square and Belmont. Close to lake and beach, it's also great for getting outdoors, with heaps of bushland to explore as well.\n\n- Gas kitchen with glossy white cabinetry, stone surfaces, modern appliances, breakfast bar\n- Three bedrooms on upper level, each with carpet and built-in robes\n- Spotless bathroom with shower over corner bath\n- Further family living, laundry and fourth bedroom open to alfresco\n- Workshop and under-house storage, garden shed in yard\n- Split-system AC, double enclosed carport\n- Moments to schools, Jewellstown Plaza and Tavern\n\n* This information, including but not limited to photographs (which may show boundaries), copywriting, floorplans, and site plans, has been prepared solely for the purpose of marketing this property. While all care has been taken to ensure accuracy, we do not accept any responsibility for errors, omissions, or inaccuracies. We strongly recommend that all interested parties make their own enquiries and seek independent advice, including speaking with their conveyancer regarding boundaries and, where appropriate, obtaining a surveyor's report, to verify the information provided.",
+        "garage_spaces": 2,
+        "land_size": "973 m²"
+      },
+      "coordinates": {
+        "latitude": -33.01183148,
+        "longitude": 151.67286749
+      },
+      "gnaf_pid": "GANSW704079896",
+      "listing_date": "2025-10-07",
+      "price": 1250000,
+      "property_type": "House"
+    },
+    .......
+    {
+      "address": {
+        "sa1": "11101120634",
+        "sal": "Belmont North",
+        "state": "NSW",
+        "street": "380-384 Pacific Highway"
+      },
+      "area_level": "address",
+      "area_name": "380-384 Pacific Highway, Belmont North, NSW",
+      "attributes": {
+        "bathrooms": null,
+        "bedrooms": null,
+        "building_size": "1377.0",
+        "description": "A rare strategic offering providing a prominent sought after northbound corner site location poised to capitalise on burgeoning local development.\n\n 1,377m* Site area\n\n Zone MU1: Mixed use\n\n Substantial 47.5m* Pacific Highway frontage\n\n Fenced hardstand yard\n\n Site office\n\n\nFor Sale: Expressions of Interest campaign closing 4PM Monday 27 October 2025.\nAll offers must be received by the Agent in writing by the deadline to be considered. \n\n\n\n\n*Approximately",
+        "garage_spaces": null,
+        "land_size": "1377.0"
+      },
+      "coordinates": {
+        "latitude": -33.02305765,
+        "longitude": 151.66381854
+      },
+      "gnaf_pid": "GANSW716483968",
+      "listing_date": "2025-09-23",
+      "price": 1800000,
+      "property_type": "Unit"
+    }
+  ]
+}
+
+
+List Suburbs:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/suburbs?state=VIC&page=50&limit=4" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+Response:
+{
+  "page": 50,
+  "results": [
+    {
+      "area_level": "suburb",
+      "area_name": "Bagshot",
+      "information": {
+        "ced": "Bendigo",
+        "cr": "Bendigo",
+        "gccsa": "Rest of Vic.",
+        "lga": "Greater Bendigo",
+        "poa": "3551",
+        "sa2": "Bendigo Surrounds - North",
+        "sa3": "Loddon - Elmore",
+        "sa4": "Bendigo",
+        "sed": "Bendigo East (Northern Victoria)",
+        "state": "Victoria"
+      }
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Bagshot North",
+      "information": {
+        "ced": "Bendigo",
+        "cr": "Bendigo",
+        "gccsa": "Rest of Vic.",
+        "lga": "Greater Bendigo",
+        "poa": "3551",
+        "sa2": "Bendigo Surrounds - North",
+        "sa3": "Loddon - Elmore",
+        "sa4": "Bendigo",
+        "sed": "Bendigo East (Northern Victoria)",
+        "state": "Victoria"
+      }
+    }
+  ],
+  "total_pages": 1473,
+  "total_records": 2946
+}
+
+Market Insights:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/market?suburb=Belmont+North&metric=price&property_type=all" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+list of metrics: price, rent, vacancy, volume, yield, growth, growth_forcast, sold_count, stock_on_market, time_on_market
+property_type: house, unit, all
+
+Response:
+{
+  "results": [
+    [
+      {
+        "area_level": "suburb",
+        "area_name": "Belmont North",
+        "cr": {
+          "area_level": "cr",
+          "area_name": "Newcastle and Lake Macquarie",
+          "property_type": "house",
+          "value": 319000
+        },
+        "date": "2003-05-31",
+        "metric": "sell_price",
+        "property_type": "house",
+        "sa3": {
+          "area_level": "sa3",
+          "area_name": "Lake Macquarie - East",
+          "property_type": "house",
+          "value": 302000
+        },
+        "value": 277000
+      },
+      {
+        "area_level": "suburb",
+        "area_name": "Belmont North",
+        "cr": {
+          "area_level": "cr",
+          "area_name": "Newcastle and Lake Macquarie",
+          "property_type": "house",
+          "value": 324000
+        },
+        "date": "2003-06-30",
+        "metric": "sell_price",
+        "property_type": "house",
+        "sa3": {
+          "area_level": "sa3",
+          "area_name": "Lake Macquarie - East",
+          "property_type": "house",
+          "value": 300000
+        },
+        "value": 277000
+      },
+      .........
+      {
+        "area_level": "suburb",
+        "area_name": "Belmont North",
+        "cr": {
+          "area_level": "cr",
+          "area_name": "Newcastle and Lake Macquarie",
+          "property_type": "house",
+          "value": 1050000
+        },
+        "date": "2025-10-15",
+        "metric": "sell_price",
+        "property_type": "house",
+        "sa3": {
+          "area_level": "sa3",
+          "area_name": "Lake Macquarie - East",
+          "property_type": "house",
+          "value": 1050000
+        },
+        "value": 1020000
+      }
+    ],
+    [
+      {
+        "area_level": "suburb",
+        "area_name": "Belmont North",
+        "cr": {
+          "area_level": "cr",
+          "area_name": "Newcastle and Lake Macquarie",
+          "property_type": "unit",
+          "value": 380000
+        },
+        "date": "2004-02-29",
+        "metric": "sell_price",
+        "property_type": "unit",
+        "sa3": {
+          "area_level": "sa3",
+          "area_name": "Lake Macquarie - East",
+          "property_type": "unit",
+          "value": 342000
+        },
+        "value": 347000
+      },
+      {
+        "area_level": "suburb",
+        "area_name": "Belmont North",
+        "cr": {
+          "area_level": "cr",
+          "area_name": "Newcastle and Lake Macquarie",
+          "property_type": "unit",
+          "value": 492000
+        },
+        "date": "2004-03-31",
+        "metric": "sell_price",
+        "property_type": "unit",
+        "sa3": {
+          "area_level": "sa3",
+          "area_name": "Lake Macquarie - East",
+          "property_type": "unit",
+          "value": 345000
+        },
+        "value": 347000
+      },
+      {
+        "area_level": "suburb",
+        "area_name": "Belmont North",
+        "cr": {
+          "area_level": "cr",
+          "area_name": "Newcastle and Lake Macquarie",
+          "property_type": "unit",
+          "value": 682000
+        },
+        "date": "2025-09-28",
+        "metric": "sell_price",
+        "property_type": "unit",
+        "sa3": {
+          "area_level": "sa3",
+          "area_name": "Lake Macquarie - East",
+          "property_type": "unit",
+          "value": 687000
+        },
+        "value": 575000
+      }
+    ]
+  ]
+}
+
+
+Market Insights by Pocket:
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/pocket?suburb=Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+
+List of property_type: house, unit, all
+
+Response:
+{
+  "results": [
+    [
+      {
+        "area_level": "sa1",
+        "area_name": "11101120609",
+        "date": "2025-10-31",
+        "growth": 2.873015873015873,
+        "metric": "median_price_per_pocket",
+        "property_type": "house",
+        "value": 1220000
+      },
+      ......
+      {
+        "area_level": "sa1",
+        "area_name": "11101120602",
+        "date": "2025-10-31",
+        "growth": 0.751207729468599,
+        "metric": "median_price_per_pocket",
+        "property_type": "house",
+        "value": 1450000
+      }
+    ],
+    [
+      {
+        "area_level": "sa1",
+        "area_name": "11101120609",
+        "date": "2025-10-31",
+        "growth": 0.19788918205804748,
+        "metric": "median_price_per_pocket",
+        "property_type": "unit",
+        "value": 454000
+      },
+      ......
+      {
+        "area_level": "sa1",
+        "area_name": "11101120602",
+        "date": "2025-10-31",
+        "growth": null,
+        "metric": "median_price_per_pocket",
+        "property_type": "unit",
+        "value": 555000
+      }
+    ]
+  ]
+}
+
+
+Market Insights by Street:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/streets?suburb=Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+list of property_type: house, unit, all
+
+Response:
+{
+  "results": [
+    [
+      {
+        "area_level": "suburb",
+        "area_name": "Whole of Belmont North",
+        "growth": 1.28,
+        "properties": 1373,
+        "property_type": "house",
+        "renters_percentage": 0.11,
+        "street_type": "Suburb",
+        "turnover_rate": {
+          "comment": "Average Turnover",
+          "value": 12.5
+        },
+        "turnover_rate_rent": {
+          "comment": "Quite Tightly Held",
+          "value": 10.2
+        },
+        "value": 1020000,
+        "value_rent": 743
+      },
+      .......
+      {
+        "area_level": "street",
+        "area_name": "Nyanda Ave",
+        "growth": null,
+        "properties": 2,
+        "property_type": "house",
+        "renters_percentage": 0.76,
+        "street_type": "Quiet Residential",
+        "turnover_rate": {
+          "comment": "Very High Turnover",
+          "value": 5
+        },
+        "turnover_rate_rent": {
+          "comment": "Average Turnover",
+          "value": 5
+        },
+        "value": 812700,
+        "value_rent": 626.2
+      },
+      {
+        "area_level": "street",
+        "area_name": "Bluebell St",
+        "growth": null,
+        "properties": 1,
+        "property_type": "house",
+        "renters_percentage": 0.66,
+        "street_type": "Quiet Residential",
+        "turnover_rate": {},
+        "turnover_rate_rent": {},
+        "value": 2881000,
+        "value_rent": null
+      }
+    ],
+    [
+      {
+        "area_level": "street",
+        "area_name": "Pacific Hwy",
+        "growth": 0.231,
+        "properties": 69,
+        "property_type": "unit",
+        "renters_percentage": 0.29,
+        "street_type": "Major Road",
+        "turnover_rate": {
+          "comment": "High Turnover",
+          "value": 11.2
+        },
+        "turnover_rate_rent": {
+          "comment": "Quite Tightly Held",
+          "value": 6
+        },
+        "value": 1097000,
+        "value_rent": 355.1
+      },
+      {
+        "area_level": "street",
+        "area_name": "Vincent St",
+        "growth": null,
+        "properties": 36,
+        "property_type": "unit",
+        "renters_percentage": 0.1,
+        "street_type": "Quiet Residential",
+        "turnover_rate": {
+          "comment": "High Turnover",
+          "value": 10.2
+        },
+        "turnover_rate_rent": {
+          "comment": "Quite Tightly Held",
+          "value": 6.7
+        },
+        "value": 390000,
+        "value_rent": null
+      },
+      ......
+      {
+        "area_level": "street",
+        "area_name": "Maxwell Ave",
+        "growth": null,
+        "properties": 1,
+        "property_type": "unit",
+        "renters_percentage": 0.21,
+        "street_type": "Quiet Residential",
+        "turnover_rate": {
+          "comment": "Average Turnover",
+          "value": 13
+        },
+        "turnover_rate_rent": {
+          "comment": "Very Tightly Held",
+          "value": 12.5
+        },
+        "value": 536700,
+        "value_rent": null
+      },
+      {
+        "area_level": "street",
+        "area_name": "Nyanda Ave",
+        "growth": null,
+        "properties": 1,
+        "property_type": "unit",
+        "renters_percentage": 0.76,
+        "street_type": "Quiet Residential",
+        "turnover_rate": {
+          "comment": "Very High Turnover",
+          "value": 5
+        },
+        "turnover_rate_rent": {
+          "comment": "Average Turnover",
+          "value": 5
+        },
+        "value": 458600,
+        "value_rent": null
+      }
+    ]
+  ]
+}
+
+Risk Factors:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/risk?suburb=Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+Response:
+{
+  "results": [
+    {
+      "area_level": "Layer",
+      "area_name": "Risk Layer",
+      "name": "Fire",
+      "value": "",
+      "value_unit": null
+    },
+    {
+      "area_level": "Layer",
+      "area_name": "Risk Layer",
+      "name": "Flood",
+      "value": "",
+      "value_unit": null
+    },
+    {
+      "area_level": "Layer",
+      "area_name": "Risk Layer",
+      "name": "Heritage",
+      "value": "",
+      "value_unit": null
+    },
+    {
+      "area_level": "Layer",
+      "area_name": "Risk Layer",
+      "name": "Public Housing",
+      "value": "6.3%",
+      "value_unit": "Properties Proportion"
+    },
+    {
+      "area_level": "Layer",
+      "area_name": "Risk Layer",
+      "name": "Public Housing",
+      "value": "36.9%",
+      "value_unit": "Properties Proportion"
+    },
+    {
+      "area_level": "Layer",
+      "area_name": "Risk Layer",
+      "name": "Public Housing",
+      "value": "28.7%",
+      "value_unit": "Properties Proportion"
+    },
+    {
+      "area_level": "Layer",
+      "area_name": "Risk Layer",
+      "name": "Public Housing",
+      "value": "2.5%",
+      "value_unit": "Properties Proportion"
+    },
+    {
+      "area_level": "Layer",
+      "area_name": "Risk Layer",
+      "name": "Public Housing",
+      "value": "15.7%",
+      "value_unit": "Properties Proportion"
+    },
+    {
+      "area_level": "Layer",
+      "area_name": "Risk Layer",
+      "name": "Public Housing",
+      "value": "6.2%",
+      "value_unit": "Properties Proportion"
+    },
+    {
+      "area_level": "Layer",
+      "area_name": "Risk Layer",
+      "name": "Public Housing",
+      "value": "2.2%",
+      "value_unit": "Properties Proportion"
+    }
+  ]
+}
+
+School Catchments:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/catchments?suburb=Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+Response:
+{
+  "results": [
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "attendance_rate": 0.78,
+      "boys": 406,
+      "catchment_name": "Belmont HS",
+      "gender": "Coed",
+      "girls": 389,
+      "id": 42097,
+      "naplan": 0.43112933634992456,
+      "naplan_rank": "NAPLAN bottom 43%",
+      "school_level_type": "Secondary",
+      "school_name": "Belmont High School",
+      "school_sector_type": "Public",
+      "socioeconomic": 0.2934553872053872,
+      "socioeconomic_rank": "Affluence bottom 29%"
+    },
+    ....
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "attendance_rate": 0.89,
+      "boys": 165,
+      "catchment_name": "Jewells Primary School",
+      "gender": "Coed",
+      "girls": 137,
+      "id": 42049,
+      "naplan": 0.694617118701754,
+      "naplan_rank": "NAPLAN top 31%",
+      "school_level_type": "Primary",
+      "school_name": "Jewells Primary School",
+      "school_sector_type": "Public",
+      "socioeconomic": 0.534059962368786,
+      "socioeconomic_rank": "Affluence top 47%"
+    }
+  ]
+}
+
+
+Schools:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/schools?suburb=Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+Response:
+{
+  "results": [
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "attendance_rate": 0.89,
+      "boys": 90,
+      "gender": "Coed",
+      "girls": 82,
+      "id": 42002,
+      "name": "Belmont North Public School",
+      "naplan": 0.6282832390938133,
+      "naplan_rank": "NAPLAN top 37%",
+      "school_level_type": "Primary",
+      "school_sector_type": "Public",
+      "socioeconomic": 0.17342543077837194,
+      "socioeconomic_rank": "Affluence bottom 17%"
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "attendance_rate": 0.88,
+      "boys": 385,
+      "gender": "Coed",
+      "girls": 350,
+      "id": 44016,
+      "name": "Belmont Christian College",
+      "naplan": 0.7306959133962242,
+      "naplan_rank": "NAPLAN top 27%",
+      "school_level_type": "Combined",
+      "school_sector_type": "Private",
+      "socioeconomic": 0.7843137254901961,
+      "socioeconomic_rank": "Affluence top 22%"
+    }
+  ]
+}
+
+Similar Suburbs:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/similar?suburb=Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+Response:
+{
+  "results": [
+    {
+      "area_level": "suburb",
+      "area_name": "Elermore Vale",
+      "keywords": "Similar Demographic, Closer to Schools",
+      "price": {
+        "house": 816000,
+        "unit": 680000
+      },
+      "summary": "Elermore Vale, though similar in demographic profile to Belmont North, is closer to educational institutions."
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Lambton",
+      "keywords": "Family-Focused, More Parks",
+      "price": {
+        "house": 1080000,
+        "unit": 697000
+      },
+      "summary": "Lambton, much like Belmont North, is an ideal location for family-focused living. However, Lambton offers a greater array of parks and recreational options."
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Charlestown (NSW)",
+      "keywords": "More Bustling, Similar Vibe",
+      "price": {
+        "house": 1040000,
+        "unit": 695000
+      },
+      "summary": "Charlestown, while similar to Belmont North in terms of lifestyle and community vibe, offers a more bustling retail and dining scene."
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Valentine",
+      "keywords": "Richer, more Peaceful",
+      "price": {
+        "house": 1260000,
+        "unit": 828000
+      },
+      "summary": "Valentine is a serene and tranquil suburb, much like Belmont North. Yet, Valentine boasts a higher average household income."
+    }
+  ]
+}
+
+Suburb Information:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/info?suburb=Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+Response:
+{
+  "information": {
+    "area_level": "suburb",
+    "area_name": "Belmont North",
+    "geo_divisions": {
+      "ced": "Shortland",
+      "cr": "Newcastle and Lake Macquarie",
+      "gccsa": "Rest of NSW",
+      "lga": "Lake Macquarie",
+      "poa": "2280",
+      "region": "Newcastle",
+      "sa2": "Belmont - Bennetts Green",
+      "sa3": "Lake Macquarie - East",
+      "sa4": "Newcastle and Lake Macquarie",
+      "sal": "Belmont North",
+      "sed": "Swansea",
+      "state": "New South Wales"
+    },
+    "postcode": "2280",
+    "state": "New South Wales",
+    "state_abr": "NSW"
+  }
+}
+
+Summary:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/summary?suburb=Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+Response:
+{
+  "results": [
+    {
+      "adjectives": [
+        "temperate",
+        "breezy",
+        "mild"
+      ],
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "comment": " Average climate and weather",
+      "id": "climate-score",
+      "name": "Climate Score",
+      "summary": [
+        "Belmont North enjoys a temperate climate with pleasant sea breezes common due to its proximity to Lake Macquarie and the Pacific coastline. Summers are warm but rarely extreme, thanks to the coastal influence. Occasional offshore winds and mild winters make outdoor activities viable year-round."
+      ],
+      "value": "68/100"
+    },
+    {
+      "adjectives": [
+        "connected",
+        "welcoming",
+        "active"
+      ],
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "comment": "Very strong community",
+      "id": "community-score",
+      "name": "Community Score",
+      "summary": [
+        "Local sporting clubs, such as those around Belmont North Football Field, bring neighbours together and reinforce a strong sense of belonging. Annual street festivals and long-standing community events reflect the high engagement between residents. Friendly interactions, volunteer groups, and active local committees make this an extremely cohesive suburb."
+      ],
+      "value": "90/100"
+    },
+    {
+      "adjectives": [
+        "open-minded",
+        "inclusive",
+        "progressive"
+      ],
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "comment": "Below average",
+      "id": "conservatism-score",
+      "name": "Conservatism Score",
+      "summary": [
+        "Belmont North's demographic skews progressive, evidenced by support for community initiatives and cultural diversity. The prevalence of creative arts workshops and progressive school programs fosters inclusivity, making it a forward-thinking suburb."
+      ],
+      "value": "33/100"
+    },
+    {
+      "adjectives": [
+        "accessible",
+        "practical",
+        "well-situated"
+      ],
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "comment": "Above Average quality of location and access to amenities",
+      "id": "convenience-score",
+      "name": "Convenience Score",
+      "summary": [
+        "Shops along Wommara Avenue, proximity to Belmont Hospital, and easy access to major bus routes enhance living ease. Local markets, essential services, and nearby schools ensure day-to-day needs are met with minimal travel."
+      ],
+      "value": "76/100"
+    },
+    {
+      "adjectives": [
+        "dependable",
+        "local",
+        "steady"
+      ],
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "comment": "Average",
+      "id": "education-score",
+      "name": "Education Score",
+      "summary": [
+        "Public schools like Belmont North Primary provide steady educational options within the suburb. Although education facilities are solid, most advanced programs or selective schooling require a short commute to neighbouring areas."
+      ],
+      "value": "5/10"
+    },
+    {
+      "adjectives": [
+        "nurturing",
+        "secure",
+        "community-oriented"
+      ],
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "comment": "Above Average",
+      "id": "family-score",
+      "name": "Family Score",
+      "summary": [
+        "Family-friendly parks such as Rawson Park and safe bike paths along the Fernleigh Track make Belmont North attractive for households with children. A variety of playgrounds and active school communities foster a strong environment for young families."
+      ],
+      "value": "80/100"
+    },
+    {
+      "adjectives": [
+        "up-and-coming",
+        "casual",
+        "artsy"
+      ],
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "comment": "Average",
+      "id": "hip-score",
+      "name": "Hip Score",
+      "summary": [
+        "The suburb features a handful of edgy cafés and creative spaces, particularly along the Charlestown Road fringe. While there’s a growing music and arts scene, it's still quietly emerging compared to trendier neighbours."
+      ],
+      "value": "59/100"
+    },
+    {
+      "adjectives": [
+        "vibrant",
+        "healthy",
+        "relaxed"
+      ],
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "comment": "Above Average",
+      "id": "lifestyle-score",
+      "name": "Lifestyle Score",
+      "summary": [
+        "Residents enjoy coastal walking tracks, weekend sailing on Lake Macquarie, and a variety of local eateries. Outdoor fitness groups meet at sunrise along the coast, capturing the relaxed yet active lifestyle that defines Belmont North."
+      ],
+      "value": "78/100"
+    },
+    {
+      "adjectives": [
+        "reassuring",
+        "secure",
+        "orderly"
+      ],
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "comment": "Extremely low crime levels",
+      "id": "safety-score",
+      "name": "Safety Score",
+      "summary": [
+        "Statistics reflect consistently low crime rates, with neighbourhood watch groups active near Belmont North Community Centre. Well-lit streets and engaged residents contribute to a strong sense of safety day and night."
+      ],
+      "value": "86/100"
+    },
+    {
+      "adjectives": [
+        "peaceful",
+        "leafy",
+        "restful"
+      ],
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "comment": "High",
+      "id": "tranquility-score",
+      "name": "Tranquility Score",
+      "summary": [
+        "Nestled beside bushland reserves, many pockets of Belmont North offer quiet streets and peaceful surroundings. Morning birdsong and low traffic around side roads enhance the suburb’s calming atmosphere."
+      ],
+      "value": "83/100"
+    }
+  ]
+}
+
+
+Zoning:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/suburb/zoning?suburb=Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+Response:
+{
+  "results": [
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "category": "Residential Zones",
+      "name": "Medium Density Residential"
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "category": "Residential Zones",
+      "name": "Low Density Residential"
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "category": "Commercial Zones",
+      "name": "Business Park"
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "category": "Commercial Zones",
+      "name": "Mixed Use"
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "category": "Commercial Zones",
+      "name": "Transition"
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "category": "Environmental Zones",
+      "name": "Environmental Conservation"
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "category": "Environmental Zones",
+      "name": "Environmental Living"
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "category": "Environmental Zones",
+      "name": "Environmental Management"
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "category": "Other Zones",
+      "name": "Other"
+    },
+    {
+      "area_level": "suburb",
+      "area_name": "Belmont North",
+      "category": "Industrial Zones",
+      "name": "Light Industrial"
+    }
+  ]
+}
+
+
+
+With property:
+
+It is basically the same as suburb but id gets id. Instead of suburb it reads the id. And it gets the id from here:
+Get GNAF_ID (Geocoder):
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/property/address?address=27+Arlington+Street%2C+Belmont+North" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+Response:
+{
+  "results": [
+    {
+      "abbr": "27 ARLINGTON ST BELMONT NORTH",
+      "display_name": "27 Arlington Street, Belmont North",
+      "id": "GANSW704074813",
+      "name": "27 Arlington Street, Belmont North",
+      "property_type": "house",
+      "typ": "addr"
+    },
+    ......
+    {
+      "abbr": "27 ARLINGTON ST FIVE DOCK",
+      "display_name": "27 Arlington Street, Five Dock",
+      "id": "GANSW704767818",
+      "name": "27 Arlington Street, Five Dock",
+      "property_type": "house",
+      "typ": "addr"
+    },
+    {
+      "abbr": "27 ARLINGTON ST GOROKAN",
+      "display_name": "27 Arlington Street, Gorokan",
+      "id": "GANSW704853159",
+      "name": "27 Arlington Street, Gorokan",
+      "property_type": "house",
+      "typ": "addr"
+    }
+  ]
+}
+
+Request:
+
+curl -X GET "https://www.microburbs.com.au/report_generator/api/property/amenity?id=GANSW704074813" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+Response:
+{
+  "information": {
+    "results": [
+      
+      {
+        "area_level": "address",
+        "area_name": "27 ARLINGTON STREET, Belmont North, NSW",
+        "category": "School",
+        "lat": -33.01980691990568,
+        "lon": 151.67167752400218,
+        "name": "Belmont North Public School"
+      },
+      {
+        "area_level": "address",
+        "area_name": "27 ARLINGTON STREET, Belmont North, NSW",
+        "category": "Restaurant",
+        "lat": -33.0212761,
+        "lon": 151.6761199,
+        "name": "Ocean Jewel Takeaway"
+      },
+      ....
+      {
+        "area_level": "address",
+        "area_name": "27 ARLINGTON STREET, Belmont North, NSW",
+        "category": "Bus Stop",
+        "lat": -33.0200919,
+        "lon": 151.6682345,
+        "name": ""
+      },
+      {
+        "area_level": "address",
+        "area_name": "27 ARLINGTON STREET, Belmont North, NSW",
+        "category": "School",
+        "lat": -33.0155909004674,
+        "lon": 151.68745565962374,
+        "name": "Jewells Primary School"
+      },
+      {
+        "area_level": "address",
+        "area_name": "27 ARLINGTON STREET, Belmont North, NSW",
+        "category": "Green Spaces",
+        "lat": -33.01909289603019,
+        "lon": 151.68691480566332,
+        "name": ""
+      }
+    ]
+  }
+}
+
+Neighbours Information:
+
+Request:
+curl -X GET "https://www.microburbs.com.au/report_generator/api/property/neighbours?id=GANSW704074813" \
+-H "Authorization: Bearer test" \
+-H "Content-Type: application/json"
+
+Response:
+{
+  "neighbours": [
+    {
+      "address": "14 Harrison Street",
+      "bathrooms": 1,
+      "bedrooms": 3,
+      "garage_spaces": 2,
+      "gnaf_pid": "GANSW704073016",
+      "property_history": [
+        {
+          "date": "2013-05-30",
+          "price": 420000,
+          "type": "Sold"
+        }
+      ],
+      "property_type": "house",
+      "status": "owner-occupied"
+    },
+    .....
+    {
+      "address": "18 Harrison Street",
+      "bathrooms": null,
+      "bedrooms": null,
+      "garage_spaces": null,
+      "gnaf_pid": "GANSW711798903",
+      "property_history": [
+        {
+          "date": "NaT",
+          "price": "-",
+          "type": "Other"
+        }
+      ],
+      "property_type": "house",
+      "status": "owner-occupied"
+    }
+  ],
+  "property": {
+    "address": "27 Arlington Street",
+    "bathrooms": 1,
+    "bedrooms": 1,
+    "garage_spaces": 1,
+    "gnaf_pid": "GANSW704074813",
+    "property_history": [
+      {
+        "date": "2012-03-15",
+        "price": 220000,
+        "type": "Sold"
+      },
+      {
+        "date": "2022-04-08",
+        "price": 615000,
+        "type": "Sold"
+      },
+      {
+        "date": "2022-04-28",
+        "price": 615000,
+        "type": "Sold"
+      },
+      {
+        "date": "2023-04-26",
+        "price": 759000,
+        "type": "For Sale"
+      },
+      {
+        "date": "2023-05-01",
+        "price": "-",
+        "type": "For Sale"
+      }
+    ],
+    "property_type": "house",
+    "status": "owner-occupied"
+  }
+}
+
+
+All the rest of the links are same like amenity, neighbours with property id instead of suburb name.
